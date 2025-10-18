@@ -1,0 +1,70 @@
+https://firebase.google.com
+
+Click to Go to console > Get started >Create a new Firebase project
+Project Name = ES6 B2 Project
+
+Enable Gemini in Firebase = Uncheck
+Click Continue
+
+Enable Google Analytics for this project = Uncheck 
+Click Create Project > Continue > Continue
+
+----------------------------------------------
+
+=> Register An App For Web 
+
+  => Config API key for Firebase SDK Code ( Software Development Kit)
+    
+    Click "Project overview" > Project settings > General > "web icon"
+
+    Register app > App nickname = chatroomapp
+      Also set up Firebase Hosting for this app.Learn more = Uncheck
+      click "Register app" > click "Continue to console"
+
+----------------------------------------------
+
+=> Get Firebase SDK Code ( Software Development Kit )
+
+  Click "Project overview" > Project settings > General > Your apps > CDN
+
+
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyAJ2uY0eicVjhRmuKU7FQUrTVfCKocwI1c",
+    authDomain: "es6-b2-project-34746.firebaseapp.com",
+    projectId: "es6-b2-project-34746",
+    storageBucket: "es6-b2-project-34746.firebasestorage.app",
+    messagingSenderId: "165872674733",
+    appId: "1:165872674733:web:ad258ca37a3891b64d6324"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+
+
+----------------------------------------------
+
+=> Create Database
+
+    Build > Firestore Database > Create Database
+      (i) Select edition > Standard edition > click "next"
+      (ii) Database ID & locaiion
+            Database ID = (default)
+            locaiion = asia-southeast1 (Singapore)
+            click "next"
+      (iii) Configure > Start in production mode > click "Create"
+
+
+=> Error for writing ( PERMISSION_DENIED )
+
+    Build > Firestore Database > Rules > allow read, write: if true; > "Publish"
+  
+
+----------------------------------------------
